@@ -1,0 +1,11 @@
+Origin: G00VIE
+Label: Goovie APT Repository
+Suite: stable
+Codename: stable
+Architectures: amd64 arm64
+Components: main
+Description: Official Goovie Debian/Ubuntu package repository
+Date: Mon, 21 Dec 2026 12:17:57 +0000
+SHA256:
+ b9034537c2d8ab4cd20c44169b19d7d1e5495d814ecd11e844663e3aeb948392             1090 Packages
+ 835b29c028119038655e1ce7237670e68c2bca34790287c1f77c8495c78320b5              551 Packages.gz

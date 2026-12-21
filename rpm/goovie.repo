@@ -1,0 +1,5 @@
+[goovie]
+name=Goovie Repository
+baseurl=https://g00vie.github.io/packages/rpm/
+enabled=1
+gpgcheck=0

@@ -1,0 +1,34 @@
+Package: goovie
+Version: 1.1.2
+Architecture: amd64
+Maintainer: talnz007 <Talhaniazai007@gmail.com>
+Installed-Size: 30221
+Depends: mpv
+Recommends: chromium
+Filename: pool/main/goovie_1.1.2_linux_amd64.deb
+Size: 13635512
+MD5sum: 150edad71a32788d108f8b48c590fa69
+SHA1: 116714731fd876f266223383006a1d4e8f59d7c5
+SHA256: f8b32c98142210ac25e78f35549c52997acc205621b806053b4e237fb7bd63ca
+Section: video
+Priority: optional
+Homepage: https://github.com/G00VIE/Goovie
+Description: Pure Go terminal streaming suite for Movies, TV Shows, Anime, and K-Drama
+
+Package: goovie
+Version: 1.1.2
+Architecture: arm64
+Maintainer: talnz007 <Talhaniazai007@gmail.com>
+Installed-Size: 28697
+Depends: mpv
+Recommends: chromium
+Filename: pool/main/goovie_1.1.2_linux_arm64.deb
+Size: 12827170
+MD5sum: a640d4846227e23484128d34185dc412
+SHA1: 427b6d14b6cfbe8fc4d00e353c4d559bc686fb9c
+SHA256: 5e145e3057ca8a607a938923130295590b3ee73162b2b34daa8534b65f876fc4
+Section: video
+Priority: optional
+Homepage: https://github.com/G00VIE/Goovie
+Description: Pure Go terminal streaming suite for Movies, TV Shows, Anime, and K-Drama
+
